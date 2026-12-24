@@ -1,4 +1,6 @@
 import flet as ft
+import os
+
 
 DENSITY = 0.789
 LIFE_FACTOR = 0.0002
